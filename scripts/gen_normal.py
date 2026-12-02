@@ -8,7 +8,7 @@ row per point -- the format expected by acs via RDF_INPUT.
 Example:
     python3 scripts/gen_normal.py --n 1000000 --dim 3 --sigma 0.1 \
         --out data/normal_3d_sigma0.1.xyz
-    RDF_INPUT=data/normal_3d_sigma0.1.xyz ./acs 1000000 0.1 1 0.1 4 1 --dim 3
+    RDF_INPUT=data/normal_3d_sigma0.1.xyz ./acs 1000000 0.2 1 0.1 ring 1 --dim 3
 
 The binary rescales any input to the unit cube, so the absolute center/scale
 here only affect the relative cluster tightness (controlled by sigma).
